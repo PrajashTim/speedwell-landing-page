@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexandria Estate Planning Attorney | Speedwell Law, PLLC</title>
+    <meta name="description" content="Get a complete estate plan in 14 days or less. Fixed fee. No surprises. Trusted by Alexandria families. Schedule your free discovery call today.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* ===== RESET & BASE ===== */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: #1a2332;
+            line-height: 1.6;
+            background: #fff;
+            -webkit-font-smoothing: antialiased;
+        }
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; }
+
+        /* ===== UTILITY ===== */
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+        .container--narrow { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+        .text-center { text-align: center; }
+        .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+
+        /* ===== COLORS ===== */
+        :root {
+            --navy: #1e3a5f;
+            --navy-dark: #0f2440;
+            --navy-light: #2a4d7a;
+            --gold: #c9a84c;
+            --gold-light: #e8d48b;
+            --red-urgent: #c0392b;
+            --green-cta: #1a8a3f;
+            --green-cta-hover: #15712f;
+            --bg-light: #f8f9fb;
+            --bg-warm: #faf8f5;
+            --text-primary: #1a2332;
+            --text-secondary: #4a5568;
+            --text-muted: #718096;
+            --border: #e2e8f0;
+        }
+
+        /* ===== STICKY NAV ===== */
+        .nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: rgba(255,255,255,0.97);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            padding: 12px 0;
+            transition: box-shadow 0.3s;
+        }
+        .nav.scrolled { box-shadow: 0 2px 20px rgba(0,0,0,0.08); }
+        .nav__inner {
+            max-width: 1100px; margin: 0 auto; padding: 0 24px;
+            display: flex; align-items: center; justify-content: space-between;
+        }
+        .nav__logo { height: 36px; }
+        .nav__cta {
+            background: var(--green-cta); color: #fff;
+            padding: 10px 24px; border-radius: 6px; font-weight: 600; font-size: 14px;
+            border: none; cursor: pointer; transition: background 0.2s;
+            letter-spacing: 0.3px;
+        }
+        .nav__cta:hover { background: var(--green-cta-hover); }
+        .nav__phone {
+            color: var(--navy); font-weight: 600; font-size: 15px;
+            display: flex; align-items: center; gap: 6px;
+        }
+        .nav__phone svg { width: 16px; height: 16px; }
+
+        /* ===== HERO ===== */
+        .hero {
+            padding: 140px 0 80px;
+            background: linear-gradient(175deg, #f0f4f8 0%, #fff 60%);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::after {
+            content: '';
+            position: absolute; top: 0; right: 0;
+            width: 40%; height: 100%;
+            background: linear-gradient(135deg, rgba(30,58,95,0.03) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        .hero__grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .hero__callout {
+            display: inline-block;
+            background: var(--navy);
+            color: #fff;
+            padding: 6px 16px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        .hero__headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 46px;
+            font-weight: 800;
+            line-height: 1.15;
+            color: var(--navy-dark);
+            margin-bottom: 20px;
+        }
+        .hero__headline span {
+            color: var(--red-urgent);
+            position: relative;
+        }
+        .hero__sub {
+            font-size: 19px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 32px;
+            max-width: 520px;
+        }
+        .hero__sub strong { color: var(--text-primary); }
+        .hero__cta-group { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+        .btn-primary {
+            background: var(--green-cta); color: #fff;
+            padding: 16px 36px; border-radius: 8px;
+            font-size: 17px; font-weight: 700;
+            border: none; cursor: pointer;
+            transition: all 0.2s;
+            display: inline-flex; align-items: center; gap: 8px;
+            box-shadow: 0 4px 14px rgba(26,138,63,0.3);
+        }
+        .btn-primary:hover {
+            background: var(--green-cta-hover);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(26,138,63,0.35);
+        }
+        .btn-primary svg { width: 18px; height: 18px; }
+        .hero__note {
+            font-size: 13px; color: var(--text-muted);
+            display: flex; align-items: center; gap: 6px;
+        }
+        .hero__note svg { width: 14px; height: 14px; color: var(--green-cta); flex-shrink: 0; }
+        .hero__video {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+            position: relative;
+            aspect-ratio: 16/9;
+            background: var(--navy-dark);
+        }
+        .hero__video iframe {
+            width: 100%; height: 100%;
+            border: none;
+        }
+
+        /* ===== TRUST BAR ===== */
+        .trust-bar {
+            background: var(--navy-dark);
+            padding: 20px 0;
+        }
+        .trust-bar__inner {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .trust-bar__item {
+            display: flex; align-items: center; gap: 10px;
+            color: rgba(255,255,255,0.9);
+            font-size: 14px; font-weight: 500;
+        }
+        .trust-bar__item svg { width: 20px; height: 20px; color: var(--gold); flex-shrink: 0; }
+        .trust-bar__divider {
+            width: 1px; height: 24px;
+            background: rgba(255,255,255,0.15);
+        }
+
+        /* ===== PROBLEM SECTION ===== */
+        .problem {
+            padding: 90px 0;
+            background: #fff;
+        }
+        .problem__label {
+            text-transform: uppercase;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--red-urgent);
+            margin-bottom: 16px;
+        }
+        .problem__headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--navy-dark);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+        .problem__sub {
+            font-size: 18px;
+            color: var(--text-secondary);
+            margin-bottom: 50px;
+            max-width: 650px;
+        }
+        .problem__grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+        .problem__card {
+            background: #fff;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 36px 28px;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        .problem__card::before {
+            content: '';
+            position: absolute; top: 0; left: 0; right: 0;
+            height: 4px;
+            background: var(--red-urgent);
+        }
+        .problem__card-icon {
+            width: 48px; height: 48px;
+            background: #fef2f2;
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            margin-bottom: 20px;
+        }
+        .problem__card-icon svg { width: 24px; height: 24px; color: var(--red-urgent); }
+        .problem__card h3 {
+            font-size: 20px; font-weight: 700;
+            color: var(--navy-dark);
+            margin-bottom: 12px;
+        }
+        .problem__card p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+        .problem__card .stat {
+            display: block;
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--red-urgent);
+            margin-bottom: 4px;
+        }
+
+        /* ===== SOLUTION SECTION ===== */
+        .solution {
+            padding: 90px 0;
+            background: var(--bg-light);
+        }
+        .solution__label {
+            text-transform: uppercase;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--green-cta);
+            margin-bottom: 16px;
+        }
+        .solution__headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--navy-dark);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+        .solution__sub {
+            font-size: 18px;
+            color: var(--text-secondary);
+            margin-bottom: 50px;
+            max-width: 650px;
+        }
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            margin-bottom: 50px;
+        }
+        .process-step {
+            text-align: center;
+            padding: 40px 28px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+            position: relative;
+        }
+        .process-step__num {
+            width: 52px; height: 52px;
+            background: var(--navy);
+            color: #fff;
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 22px; font-weight: 800;
+            margin: 0 auto 20px;
+        }
+        .process-step h3 {
+            font-size: 20px; font-weight: 700;
+            color: var(--navy-dark);
+            margin-bottom: 10px;
+        }
+        .process-step p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+        .process-step__time {
+            display: inline-block;
+            background: #ecfdf5;
+            color: var(--green-cta);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-top: 14px;
+            letter-spacing: 0.5px;
+        }
+        .process-arrow {
+            display: none; /* shown on desktop via pseudo-elements */
+        }
+
+        /* ===== VALUE STACK ===== */
+        .value-stack {
+            padding: 90px 0;
+            background: #fff;
+        }
+        .value-stack__headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--navy-dark);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+        .value-stack__sub {
+            font-size: 18px;
+            color: var(--text-secondary);
+            margin-bottom: 50px;
+            max-width: 650px;
+        }
+        .stack-card {
+            background: var(--bg-light);
+            border-radius: 16px;
+            padding: 48px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .stack-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .stack-item:last-child { border-bottom: none; }
+        .stack-item__left {
+            display: flex; align-items: center; gap: 14px;
+        }
+        .stack-item__check {
+            width: 28px; height: 28px;
+            background: #ecfdf5;
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0;
+        }
+        .stack-item__check svg { width: 14px; height: 14px; color: var(--green-cta); }
+        .stack-item__name {
+            font-size: 17px; font-weight: 600;
+            color: var(--text-primary);
+        }
+        .stack-item__name small {
+            display: block;
+            font-size: 13px;
+            font-weight: 400;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+        .stack-item__value {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-decoration: line-through;
+        }
+        .stack-total {
+            text-align: center;
+            margin-top: 36px;
+            padding-top: 28px;
+            border-top: 2px solid var(--navy);
+        }
+        .stack-total__label {
+            font-size: 14px; font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 4px;
+        }
+        .stack-total__old {
+            font-size: 24px; font-weight: 700;
+            color: var(--text-muted);
+            text-decoration: line-through;
+            margin-bottom: 8px;
+        }
+        .stack-total__tagline {
+            font-size: 18px;
+            color: var(--text-secondary);
+            margin-top: 8px;
+        }
+        .stack-total__tagline strong { color: var(--navy-dark); }
+
+        /* ===== SOCIAL PROOF ===== */
+        .social-proof {
+            padding: 90px 0;
+            background: var(--bg-warm);
+        }
+        .social-proof__headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            font-weight: 800;
+            color: var(--navy-dark);
+            margin-bottom: 50px;
+            line-height: 1.2;
+        }
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+            margin-bottom: 50px;
+        }
+        .testimonial {
+            background: #fff;
+            border-radius: 12px;
+            padding: 32px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+            position: relative;
+        }
+        .testimonial__stars {
+            color: var(--gold);
+            font-size: 18px;
+            margin-bottom: 14px;
+            letter-spacing: 2px;
+        }
+        .testimonial__text {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 18px;
+            font-style: italic;
+        }
+        .testimonial__author {
+            font-size: 15px; font-weight: 700;
+            color: var(--navy-dark);
+        }
+        .testimonial__location {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+        .credentials {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 48px;
+            flex-wrap: wrap;
+            padding-top: 40px;
+            border-top: 1px solid var(--border);
+        }
+        .credential {
+            text-align: center;
+        }
+        .credential__badge {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .credential__name {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--navy-dark);
+            margin-top: 4px;
+        }
+
+        /* ===== VIDEO SECTION ===== */
+        .videos {
+            padding: 90px 0;
+            background: #fff;
+        }
+        .videos__headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--navy-dark);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+        .videos__sub {
+            font-size: 17px;
+            color: var(--text-secondary);
+            margin-bottom: 50px;
+        }
+        .videos__grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+        .video-card {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+            background: #fff;
+        }
+        .video-card__embed {
+            aspect-ratio: 16/9;
+            background: var(--navy-dark);
+        }
+        .video-card__embed iframe {
+            width: 100%; height: 100%; border: none;
+        }
+        .video-card__title {
+            padding: 16px 20px;
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--navy-dark);
+        }
+
+        /* ===== GUARANTEE ===== */
+        .guarantee {
+            padding: 70px 0;
+            background: var(--bg-light);
+        }
+        .guarantee__card {
+            max-width: 750px;
+            margin: 0 auto;
+            background: #fff;
+            border: 2px solid var(--gold);
+            border-radius: 16px;
+            padding: 48px;
+            text-align: center;
+            position: relative;
+        }
+        .guarantee__badge {
+            position: absolute;
+            top: -20px; left: 50%;
+            transform: translateX(-50%);
+            background: var(--gold);
+            color: #fff;
+            padding: 8px 24px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+        .guarantee__headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--navy-dark);
+            margin-bottom: 16px;
+            margin-top: 8px;
+        }
+        .guarantee__text {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            max-width: 580px;
+            margin: 0 auto;
+        }
+
+        /* ===== ABOUT / ATTORNEY ===== */
+        .attorney {
+            padding: 90px 0;
+            background: #fff;
+        }
+        .attorney__grid {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 48px;
+            align-items: start;
+        }
+        .attorney__photo {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+            aspect-ratio: 3/4;
+            background: var(--bg-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+        .attorney__photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .attorney__label {
+            text-transform: uppercase;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .attorney__name {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--navy-dark);
+            margin-bottom: 8px;
+        }
+        .attorney__title {
+            font-size: 16px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        .attorney__bio {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+        .attorney__bio p { margin-bottom: 16px; }
+        .attorney__bio strong { color: var(--text-primary); }
+
+        /* ===== FAQ ===== */
+        .faq {
+            padding: 90px 0;
+            background: var(--bg-light);
+        }
+        .faq__headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--navy-dark);
+            margin-bottom: 50px;
+        }
+        .faq__list {
+            max-width: 750px;
+            margin: 0 auto;
+        }
+        .faq__item {
+            background: #fff;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            overflow: hidden;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+        }
+        .faq__question {
+            width: 100%;
+            padding: 22px 28px;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--navy-dark);
+            background: #fff;
+            border: none;
+            cursor: pointer;
+            text-align: left;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.2s;
+            font-family: inherit;
+        }
+        .faq__question:hover { background: #fafbfc; }
+        .faq__question svg {
+            width: 20px; height: 20px;
+            color: var(--text-muted);
+            transition: transform 0.3s;
+            flex-shrink: 0;
+            margin-left: 16px;
+        }
+        .faq__item.open .faq__question svg { transform: rotate(180deg); }
+        .faq__answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        .faq__answer-inner {
+            padding: 0 28px 22px;
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+        .faq__item.open .faq__answer { max-height: 500px; }
+
+        /* ===== URGENCY / FINAL CTA ===== */
+        .final-cta {
+            padding: 90px 0;
+            background: var(--navy-dark);
+            color: #fff;
+            text-align: center;
+        }
+        .final-cta__headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            font-weight: 800;
+            margin-bottom: 18px;
+            line-height: 1.2;
+        }
+        .final-cta__sub {
+            font-size: 18px;
+            color: rgba(255,255,255,0.75);
+            margin-bottom: 10px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+        }
+        .final-cta__urgency {
+            display: inline-block;
+            background: rgba(192,57,43,0.15);
+            border: 1px solid rgba(192,57,43,0.3);
+            color: #f5a5a0;
+            padding: 8px 20px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 32px;
+        }
+        .final-cta .btn-primary {
+            font-size: 19px;
+            padding: 18px 44px;
+        }
+        .final-cta__note {
+            margin-top: 16px;
+            font-size: 13px;
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* ===== FORM SECTION ===== */
+        .form-section {
+            padding: 90px 0;
+            background: #fff;
+        }
+        .form-section__grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+        .form-section__left h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--navy-dark);
+            margin-bottom: 18px;
+            line-height: 1.2;
+        }
+        .form-section__left p {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 28px;
+        }
+        .form-checklist {
+            list-style: none;
+        }
+        .form-checklist li {
+            display: flex; align-items: flex-start; gap: 12px;
+            padding: 10px 0;
+            font-size: 15px;
+            color: var(--text-secondary);
+        }
+        .form-checklist li svg {
+            width: 20px; height: 20px;
+            color: var(--green-cta);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        .form-section__right {
+            background: var(--bg-light);
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+        .form-section__right h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--navy-dark);
+            margin-bottom: 6px;
+            text-align: center;
+        }
+        .form-section__right .form-sub {
+            font-size: 14px;
+            color: var(--text-muted);
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--navy-dark);
+            color: rgba(255,255,255,0.6);
+            padding: 40px 0;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+        .footer__inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+        .footer a {
+            color: rgba(255,255,255,0.6);
+            text-decoration: underline;
+        }
+        .footer a:hover { color: #fff; }
+
+        /* ===== MID-PAGE CTA STRIP ===== */
+        .cta-strip {
+            padding: 50px 0;
+            background: var(--navy);
+            text-align: center;
+        }
+        .cta-strip__text {
+            font-size: 22px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+        .cta-strip .btn-primary {
+            background: #fff;
+            color: var(--navy-dark);
+        }
+        .cta-strip .btn-primary:hover {
+            background: #f0f0f0;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 900px) {
+            .hero__grid { grid-template-columns: 1fr; gap: 40px; }
+            .hero__headline { font-size: 34px; }
+            .hero { padding: 120px 0 60px; }
+            .problem__grid { grid-template-columns: 1fr; }
+            .process-steps { grid-template-columns: 1fr; }
+            .testimonials { grid-template-columns: 1fr; }
+            .videos__grid { grid-template-columns: 1fr; }
+            .attorney__grid { grid-template-columns: 1fr; }
+            .form-section__grid { grid-template-columns: 1fr; }
+            .credentials { gap: 32px; }
+            .nav__phone { display: none; }
+            .final-cta__headline { font-size: 30px; }
+        }
+
+        @media (max-width: 600px) {
+            .hero__headline { font-size: 28px; }
+            .hero__sub { font-size: 16px; }
+            .problem__headline,
+            .solution__headline,
+            .value-stack__headline,
+            .social-proof__headline,
+            .faq__headline,
+            .videos__headline { font-size: 28px; }
+            .btn-primary { width: 100%; justify-content: center; }
+            .trust-bar__inner { gap: 20px; }
+            .trust-bar__divider { display: none; }
+            .stack-card { padding: 28px 20px; }
+            .guarantee__card { padding: 36px 24px; }
+            .form-section__right { padding: 28px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== STICKY NAV ===== -->
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <img src="https://speedwelllaw.com/wp-content/uploads/2019/04/speedwell_logo-2.png" alt="Speedwell Law, PLLC" class="nav__logo">
+            <a href="tel:+17034952767" class="nav__phone">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                (703) 495-2767
+            </a>
+            <a href="#register" class="nav__cta">Schedule Free Discovery Call</a>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero__grid">
+                <div>
+                    <div class="hero__callout">Alexandria, VA Estate Planning</div>
+                    <h1 class="hero__headline">
+                        Your Family Is One Accident Away From an <span>18-Month Court Battle</span>
+                    </h1>
+                    <p class="hero__sub">
+                        Without a proper estate plan, a judge you've never met decides who raises your kids, who gets your home, and where your money goes. <strong>We fix that in 14 days &mdash; for a flat fee, with no surprises.</strong>
+                    </p>
+                    <div class="hero__cta-group">
+                        <a href="#register" class="btn-primary">
+                            Schedule Your Free Discovery Call
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                        </a>
+                    </div>
+                    <p class="hero__note" style="margin-top: 14px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                        No obligation. 100% free. Takes 2 minutes.
+                    </p>
+                </div>
+                <div class="hero__video">
+                    <iframe src="https://player.vimeo.com/video/254390112?h=7acdba3f5c&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Speedwell Law Introduction"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TRUST BAR ===== -->
+    <div class="trust-bar">
+        <div class="trust-bar__inner">
+            <div class="trust-bar__item">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                BBB Accredited
+            </div>
+            <div class="trust-bar__divider"></div>
+            <div class="trust-bar__item">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                Super Lawyers Rated
+            </div>
+            <div class="trust-bar__divider"></div>
+            <div class="trust-bar__item">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                Flat-Fee Pricing
+            </div>
+            <div class="trust-bar__divider"></div>
+            <div class="trust-bar__item">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                100% Virtual Available
+            </div>
+            <div class="trust-bar__divider"></div>
+            <div class="trust-bar__item">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                6-Month Settlement Guarantee
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== PROBLEM AGITATION ===== -->
+    <section class="problem">
+        <div class="container">
+            <p class="problem__label">The uncomfortable truth</p>
+            <h2 class="problem__headline">Here's What Happens to Your Family Without a Plan</h2>
+            <p class="problem__sub">Every week we meet families who said "I'll get to it later" &mdash; until a stroke, accident, or diagnosis forced them into crisis mode. Don't let this be your family.</p>
+            <div class="problem__grid">
+                <div class="problem__card">
+                    <div class="problem__card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                    </div>
+                    <h3>A Judge Takes Control</h3>
+                    <p>Without an estate plan, the court appoints someone to manage your assets and make medical decisions for you. <strong>You lose all say</strong> in who handles your money, your home, and your care.</p>
+                </div>
+                <div class="problem__card">
+                    <div class="problem__card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3>Probate Drains Everything</h3>
+                    <p>Virginia probate can take <strong>12-18 months</strong> and cost your family <strong>$10,000-$50,000+</strong> in legal fees. Your family's finances become public record. Creditors and distant relatives come out of the woodwork.</p>
+                </div>
+                <div class="problem__card">
+                    <div class="problem__card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    </div>
+                    <h3>Your Children Pay the Price</h3>
+                    <p>Without guardianship designations, <strong>a judge you've never met decides who raises your kids</strong>. Without a trust, they inherit everything at 18 with no guidance, no restrictions, and no protection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MID CTA ===== -->
+    <div class="cta-strip">
+        <div class="container">
+            <p class="cta-strip__text">Don't leave your family's future to chance.</p>
+            <a href="#register" class="btn-primary">
+                Get Protected Now
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </a>
+        </div>
+    </div>
+
+    <!-- ===== SOLUTION / PROCESS ===== -->
+    <section class="solution">
+        <div class="container">
+            <p class="solution__label">How we protect your family</p>
+            <h2 class="solution__headline">The Speedwell Family Shield Process</h2>
+            <p class="solution__sub">We've simplified estate planning into three clear steps. No confusing legal jargon. No endless meetings. No surprise bills. Just complete protection for your family.</p>
+
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="process-step__num">1</div>
+                    <h3>Free Discovery Call</h3>
+                    <p>We learn about your family, your goals, and your concerns. You'll leave knowing exactly what you need and what it costs. No pressure, no obligation.</p>
+                    <span class="process-step__time">30 minutes &bull; Free</span>
+                </div>
+                <div class="process-step">
+                    <div class="process-step__num">2</div>
+                    <h3>Your Custom Plan</h3>
+                    <p>We build your personalized estate plan together. Every document is tailored to your exact situation. Meet in-office or from home via Zoom &mdash; your choice.</p>
+                    <span class="process-step__time">1-2 meetings</span>
+                </div>
+                <div class="process-step">
+                    <div class="process-step__num">3</div>
+                    <h3>Sign & Be Protected</h3>
+                    <p>Review, sign, and your family is fully protected. We include a personalized Trust Funding Map so every asset is properly covered. Plus 1 hour of free future updates.</p>
+                    <span class="process-step__time">Done in 14 days</span>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <a href="#register" class="btn-primary">
+                    Start With a Free Discovery Call
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== VALUE STACK ===== -->
+    <section class="value-stack">
+        <div class="container text-center">
+            <h2 class="value-stack__headline">Everything You Get in the Family Shield Plan</h2>
+            <p class="value-stack__sub" style="margin-left:auto;margin-right:auto;">One flat fee. Complete protection. No hourly billing, no hidden costs, no surprises.</p>
+
+            <div class="stack-card">
+                <div class="stack-item">
+                    <div class="stack-item__left">
+                        <div class="stack-item__check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+                        <span class="stack-item__name">Revocable Living Trust<small>Avoid probate entirely &mdash; your family inherits immediately</small></span>
+                    </div>
+                </div>
+                <div class="stack-item">
+                    <div class="stack-item__left">
+                        <div class="stack-item__check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+                        <span class="stack-item__name">Pour-Over Will<small>Catches any assets not yet in the trust</small></span>
+                    </div>
+                </div>
+                <div class="stack-item">
+                    <div class="stack-item__left">
+                        <div class="stack-item__check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+                        <span class="stack-item__name">Financial Power of Attorney<small>Choose who manages your money if you can't</small></span>
+                    </div>
+                </div>
+                <div class="stack-item">
+                    <div class="stack-item__left">
+                        <div class="stack-item__check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+                        <span class="stack-item__name">Advance Medical Directive<small>Your medical wishes honored &mdash; no family disputes</small></span>
+                    </div>
+                </div>
+                <div class="stack-item">
+                    <div class="stack-item__left">
+                        <div class="stack-item__check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+                        <span class="stack-item__name">Guardian Designations<small>You choose who raises your children, not a judge</small></span>
+                    </div>
+                </div>
+                <div class="stack-item">
+                    <div class="stack-item__left">
+                        <div class="stack-item__check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+                        <span class="stack-item__name">Personalized Trust Funding Map<small>Step-by-step instructions to fund your trust properly</small></span>
+                    </div>
+                </div>
+                <div class="stack-item">
+                    <div class="stack-item__left">
+                        <div class="stack-item__check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+                        <span class="stack-item__name">1 Hour of Free Future Updates<small>Life changes? We update your plan at no extra cost</small></span>
+                    </div>
+                </div>
+                <div class="stack-item">
+                    <div class="stack-item__left">
+                        <div class="stack-item__check"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></div>
+                        <span class="stack-item__name">Zoom or In-Person Flexibility<small>Complete the entire process from the comfort of your home</small></span>
+                    </div>
+                </div>
+
+                <div class="stack-total">
+                    <p class="stack-total__tagline">All of this for <strong>one transparent, flat fee</strong> &mdash; discussed on your free discovery call.<br>No hourly billing. No hidden charges. Ever.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SOCIAL PROOF ===== -->
+    <section class="social-proof">
+        <div class="container">
+            <h2 class="social-proof__headline text-center">Families Who Chose Speedwell Law</h2>
+            <div class="testimonials">
+                <div class="testimonial">
+                    <div class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimonial__text">"I highly recommend Speedwell Law for estate planning. Misha gave us a complete estate planning package, including will, living trust, and power of attorney. The process was multi-part and very thorough. I am confident in the great estate plan we now have."</p>
+                    <p class="testimonial__author">Melissa K.</p>
+                    <p class="testimonial__location">Alexandria, VA</p>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimonial__text">"Now I have peace of mind knowing my family will be taken care of. The process was so simple and straightforward. Misha made everything easy to understand and walked me through every step. I can't recommend them enough."</p>
+                    <p class="testimonial__author">Robert S.</p>
+                    <p class="testimonial__location">Alexandria, VA</p>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimonial__text">"Misha is one of the best attorneys I have worked with. He is knowledgeable, patient, and kind. He explained everything clearly and made the entire process feel comfortable. I never felt rushed or pressured."</p>
+                    <p class="testimonial__author">Esther D.</p>
+                    <p class="testimonial__location">Northern Virginia</p>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimonial__text">"Expertise, responsiveness, and professionalism &mdash; that's what defines attorney Michael 'Misha' Gill. He handled our out-of-state property coordination involving a trust flawlessly. Highly recommend for anyone needing estate planning."</p>
+                    <p class="testimonial__author">Book R.</p>
+                    <p class="testimonial__location">Fairfax County, VA</p>
+                </div>
+            </div>
+
+            <div class="credentials">
+                <div class="credential">
+                    <p class="credential__badge">Accredited</p>
+                    <p class="credential__name">Better Business Bureau</p>
+                </div>
+                <div class="credential">
+                    <p class="credential__badge">Rated</p>
+                    <p class="credential__name">Super Lawyers</p>
+                </div>
+                <div class="credential">
+                    <p class="credential__badge">Award Winner</p>
+                    <p class="credential__name">Business Rate Award</p>
+                </div>
+                <div class="credential">
+                    <p class="credential__badge">Guarantee</p>
+                    <p class="credential__name">6-Month Estate Settlement</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LEARN FROM VIDEOS ===== -->
+    <section class="videos">
+        <div class="container text-center">
+            <h2 class="videos__headline">Get Answers Before Your Call</h2>
+            <p class="videos__sub">Watch these short videos to understand why estate planning matters and what can go wrong without it.</p>
+            <div class="videos__grid">
+                <div class="video-card">
+                    <div class="video-card__embed">
+                        <iframe src="https://player.vimeo.com/video/256317311?h=9b48de1300&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <p class="video-card__title">What's So Bad About Probate?</p>
+                </div>
+                <div class="video-card">
+                    <div class="video-card__embed">
+                        <iframe src="https://player.vimeo.com/video/256316890?h=1e09d386e0&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <p class="video-card__title">What Happens Without a Medical Directive?</p>
+                </div>
+                <div class="video-card">
+                    <div class="video-card__embed">
+                        <iframe src="https://player.vimeo.com/video/256317173?h=9a89d70185&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <p class="video-card__title">How Do I Protect My Money From Distant Relatives?</p>
+                </div>
+                <div class="video-card">
+                    <div class="video-card__embed">
+                        <iframe src="https://player.vimeo.com/video/254390112?h=7acdba3f5c&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <p class="video-card__title">Meet Speedwell Law</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MEET THE ATTORNEY ===== -->
+    <section class="attorney">
+        <div class="container">
+            <div class="attorney__grid">
+                <div class="attorney__photo">
+                    <img src="https://speedwelllaw.com/wp-content/uploads/2020/09/Alexandria-VA-Attorney-Misha-Gill.png" alt="Michael Misha Gill III - Alexandria Estate Planning Attorney">
+                </div>
+                <div>
+                    <p class="attorney__label">Your Attorney</p>
+                    <h2 class="attorney__name">Michael "Misha" Gill, III</h2>
+                    <p class="attorney__title">Founder, Speedwell Law, PLLC</p>
+                    <div class="attorney__bio">
+                        <p>Misha founded Speedwell Law with one belief: <strong>estate planning is an act of care for the people you love most.</strong></p>
+                        <p>With deep experience in estate planning, probate, and trust administration, Misha has helped hundreds of Alexandria and Northern Virginia families protect what matters. His clients include state department employees, aerospace engineers, government contractors, and families of every size.</p>
+                        <p>What sets Misha apart isn't just his legal expertise &mdash; it's that <strong>he makes the process feel human.</strong> He listens without judgment, explains without jargon, and builds plans that actually reflect how your family lives. Clients describe him as patient, kind, and refreshingly straightforward.</p>
+                        <p>Misha believes you should never dread hearing from your attorney. That's why Speedwell Law is built to be the <strong>warmest, most accessible law firm you've ever worked with.</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GUARANTEE ===== -->
+    <section class="guarantee">
+        <div class="container">
+            <div class="guarantee__card">
+                <div class="guarantee__badge">Our Promise to You</div>
+                <h2 class="guarantee__headline">The Speedwell No-Surprise Guarantee</h2>
+                <p class="guarantee__text">
+                    The price we quote on your discovery call is the price you pay. Period. No hourly billing, no hidden fees, no surprise charges &mdash; ever. If at any point during our process you feel the plan isn't right for your family, we'll make it right. We also include <strong>one full hour of free updates</strong> for the first year, because life changes and your plan should change with it.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="faq__headline text-center">Common Questions</h2>
+            <div class="faq__list">
+                <div class="faq__item">
+                    <button class="faq__question">
+                        I already have a will. Do I really need a trust?
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <div class="faq__answer-inner">A will guarantees your estate goes through probate &mdash; the public, expensive, 12-18 month court process. A revocable living trust lets your family skip probate entirely, inherit immediately, and keep everything private. For most Virginia families who own a home, a trust isn't optional &mdash; it's essential.</div>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        How much does an estate plan cost?
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <div class="faq__answer-inner">We charge a flat fee &mdash; no hourly billing, no hidden costs. Your exact investment depends on your family's specific needs, which we'll discuss on your free discovery call. We believe in 100% price transparency before you commit to anything.</div>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        I'm not wealthy. Do I even need estate planning?
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <div class="faq__answer-inner">Estate planning isn't about wealth &mdash; it's about control. If you own a home, have children, or have a bank account, you need a plan. Without one, a court decides who raises your kids, who manages your money, and who makes your medical decisions. That's true whether your estate is worth $100,000 or $10 million.</div>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        I used LegalZoom / an online template. Is that enough?
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <div class="faq__answer-inner">Online templates miss Virginia-specific requirements, proper trust funding, and the nuanced decisions that protect your family. We regularly review DIY plans that have critical gaps &mdash; unfunded trusts, missing beneficiary designations, or documents that wouldn't hold up in court. A personalized plan from an attorney who knows Virginia law is the only way to be truly protected.</div>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        Can I do everything over Zoom?
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <div class="faq__answer-inner">Yes. We're fully Zoom-capable and offer remote signing. You can complete the entire process from the comfort of your home &mdash; consultations, plan development, and document signing. Many of our clients prefer this option for its convenience.</div>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        How long does the process take?
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <div class="faq__answer-inner">Most families have their complete estate plan signed and in place within 14 days. The process typically involves 1-2 meetings plus a signing session. We respect your time and keep things efficient.</div>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        What is the "discovery call" exactly?
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+                    </button>
+                    <div class="faq__answer">
+                        <div class="faq__answer-inner">It's a free, 30-minute conversation where we learn about your family and your goals. You'll leave the call knowing exactly what documents you need, what the process looks like, and what it costs &mdash; with zero obligation. No pressure, no hard sell. Just clarity.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FINAL CTA ===== -->
+    <section class="final-cta">
+        <div class="container">
+            <h2 class="final-cta__headline">Your Family Can't Afford to Wait</h2>
+            <p class="final-cta__sub">Every day without a plan is a day your family is unprotected. Estate planning isn't about death &mdash; it's about control while you're alive and protection for the people you love.</p>
+            <p class="final-cta__urgency">We accept a limited number of new clients each month</p>
+            <br>
+            <a href="#register" class="btn-primary">
+                Schedule Your Free Discovery Call
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </a>
+            <p class="final-cta__note">Free. No obligation. Takes 2 minutes to schedule.</p>
+        </div>
+    </section>
+
+    <!-- ===== FORM SECTION ===== -->
+    <section class="form-section" id="register">
+        <div class="container">
+            <div class="form-section__grid">
+                <div class="form-section__left">
+                    <h2>Schedule Your Free Discovery Call</h2>
+                    <p>Fill out the short form and we'll reach out to schedule a time that works for you. On the call, we'll discuss your family's needs and give you a clear plan of action &mdash; with no obligation.</p>
+                    <ul class="form-checklist">
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            100% free, no-obligation consultation
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            Learn exactly what documents you need
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            Get transparent, flat-fee pricing upfront
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            In-person or virtual &mdash; your choice
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                            Speak directly with attorney Misha Gill
+                        </li>
+                    </ul>
+                </div>
+                <div class="form-section__right">
+                    <h3>Book Your Call</h3>
+                    <p class="form-sub">Takes less than 2 minutes</p>
+                    <!-- LAWMATICS INTAKE FORM -->
+                    <script src="https://cdn.lawmatics.com/intake-forms/loader.js"></script>
+                    <div class="lawmatics-intake" data-lawmatics-id="fe9b8022-215e-4382-9fbb-5436662f44b6"></div>
+                    <!-- END LAWMATICS FORM -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <div>
+                    <strong style="color:rgba(255,255,255,0.8);">Speedwell Law, PLLC</strong><br>
+                    2000 Duke St., Ste 300<br>
+                    Alexandria, Virginia 22314<br>
+                    <a href="tel:+17034952767">(703) 495-2767</a> &bull; <a href="mailto:info@speedwelllaw.com">info@speedwelllaw.com</a>
+                </div>
+                <div style="max-width:420px;">
+                    The information on this page is not legal advice and does not create an attorney-client relationship. Results vary based on individual circumstances. Office closure follows OPM guidance.<br>
+                    <a href="https://speedwelllaw.com/privacy-policy/">Privacy Policy</a> &bull; <a href="https://speedwelllaw.com/terms-of-service/">Terms of Service</a><br>
+                    &copy; 2024 Speedwell Law, PLLC. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script>
+        // Sticky nav shadow on scroll
+        window.addEventListener('scroll', function() {
+            document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 10);
+        });
+
+        // FAQ accordion
+        document.querySelectorAll('.faq__question').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                var item = this.parentElement;
+                var wasOpen = item.classList.contains('open');
+                // Close all
+                document.querySelectorAll('.faq__item').forEach(function(i) { i.classList.remove('open'); });
+                // Toggle current
+                if (!wasOpen) item.classList.add('open');
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+            a.addEventListener('click', function(e) {
+                var target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+
+    <!-- TRACKING: Add your GTM, Facebook Pixel, etc. here -->
+    <!--
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5XW345V');</script>
+    -->
+
+</body>
+</html>
